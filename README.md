@@ -1,2 +1,2 @@
-# distinkkt.pk
+# distynkt.pk
 website for domestic
